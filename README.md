@@ -4,7 +4,7 @@ Business Intelligence Analyst | Revenue Operations \& Financial Analytics
 
 
 
-### About me 
+### About me
 
 Data tells a story—if you know how to clean it first. 👋
 
@@ -69,4 +69,12 @@ Upgraded general terms to corporate standards—such as budget-to-actual varianc
 ##### \- Formal Structure
 
 Replaced casual "Tools \& Focus Areas" with Core Competencies and Selected Initiatives to align with senior corporate and consulting standards.
+
+
+
+Excel file
+
+https://1drv.ms/x/c/cfa519409e5f6b99/IQD56yVmPgk2QqUfDBkfclZ8AZHoyG3iR7kfwzrw0nyyVUs?e=BgmqvV
+
+
 
