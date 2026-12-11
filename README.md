@@ -4,9 +4,13 @@ Business Intelligence Analyst | Revenue Operations \& Financial Analytics
 
 
 
-I partner with leadership and revenue teams to transform fragmented operational data into governed reporting ecosystems and actionable business strategy. With deep expertise in SQL data modeling, automated BI architecture, and KPI governance, I deliver the financial visibility required to optimize margins, strengthen forecast accuracy, and drive customer retention.
+### About me 
 
+Data tells a story—if you know how to clean it first. 👋
 
+I’m a Data Analytics \& Business Intelligence Trainee at Per Scholas with a passion for untangling complex datasets and turning them into actionable business strategy.
+
+My background sits at the intersection of technical execution and commercial impact. By combining rigorous SQL data modeling with clear KPI governance, I build automated BI tools that empower teams to spot margin leaks, improve forecast accuracy, and boost customer retention. Check out my pinned repositories below to see how I structure data from raw ingestion to executive insight.
 
 #### Core Competencies
 
