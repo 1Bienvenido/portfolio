@@ -78,3 +78,15 @@ https://1drv.ms/x/c/cfa519409e5f6b99/IQD56yVmPgk2QqUfDBkfclZ8AZHoyG3iR7kfwzrw0ny
 
 
 
+Powerpoint file  
+
+https://1drv.ms/p/c/cfa519409e5f6b99/IQCOoU43vfYDRbiKGKMi0jbTAWW9NFZImiyGgtpDyL8EVHc?e=tgM3KR
+
+
+
+Word file 
+
+https://1drv.ms/w/c/cfa519409e5f6b99/IQC7EQ1gjCz1SZ9bqbJI5VDZAXAHwa73pG-zlZ1bKIfZnjE?e=13CAQ1
+
+https://1drv.ms/w/c/cfa519409e5f6b99/IQDPz3uLOVglSK9Y-BGb5QadAWOu9c9krFnfUGoZ9LNlNi8?e=sWyi0N
+
