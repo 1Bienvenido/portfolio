@@ -1,12 +1,20 @@
-\# Bienvenue Lassina Zoma — Business Intelligence Analyst
+# Bienvenue Lassina Zoma — Business Intelligence Analyst
 
 Focused on turning operational data into reliable reporting and clear decisions.
 
-\## Tools \& Focus Areas - \*\*Reporting:\*\* Power BI, Tableau, Excel - \*\*Data \& Modeling:\*\* SQL, data preparation, KPI design - \*\*Domains:\*\* Revenue operations, forecasting, retention
+## Tools \& Focus Areas
 
-\## Selected Projects
+Reporting: Power BI, Tableau, Excel
 
-1\. \*\*Executive KPI Tracker\*\* — Monthly margin and variance reporting.
+\- Data \& Modeling: SQL, data preparation, KPI design 
 
-2\. \*\*Customer Retention Analysis\*\* — Cohort trends and churn drivers.
+\- Domains: Revenue operations, forecasting, retention
+
+Selected Projects
+
+Executive KPI Tracker — Monthly margin and variance reporting.
+
+Customer Retention Analysis — Cohort trends and churn drivers.
+
+About
 
